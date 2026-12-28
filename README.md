@@ -2,7 +2,7 @@
 An end-to-end Data Analytics project using Python for data cleaning and EDA, PostgreSQL for SQL analysis, and Power BI for dashboard creation. This project helped me explore data, identify useful insights, and present findings through a report and presentation.
 
 ## About the Project
-=================
+
 
 This project focuses on analyzing a dataset to understand the data, identify patterns, and generate useful insights.
 
@@ -11,7 +11,7 @@ The project covers the complete data analytics process, starting with loading an
 A project report and PowerPoint presentation were also prepared to present the analysis and findings.
 
 ## Tools & Technologies
-====================
+
 1. Python – Data loading, exploration, and cleaning.
 2. VS Code – Writing and running Python code.
 3. PostgreSQL – Storing data and performing SQL queries.
@@ -19,7 +19,6 @@ A project report and PowerPoint presentation were also prepared to present the a
 5. Pandas & NumPy – Data manipulation and analysis.
 
 ## Project Workflow
-===================
 
 1. Loaded the dataset into Python.
 2. Performed Exploratory Data Analysis (EDA) to understand the data.
@@ -30,12 +29,11 @@ A project report and PowerPoint presentation were also prepared to present the a
 7. Prepared a report and PowerPoint presentation to summarize the work.
 
 ## Dashboard
-============
+
 Created an interactive Power BI dashboard to present the analysis in a clear and visual way.
 
 
 ## Key Learnings
-================
 
 - Gained practical experience in data cleaning and analysis using Python.
 - Improved SQL querying skills using PostgreSQL.
@@ -44,9 +42,6 @@ Created an interactive Power BI dashboard to present the analysis in a clear and
 - Gained experience in presenting analytical findings through reports and presentations.
 
 ## How to Run
-==============
-
-How to Run
 
 1. Clone this repository to your local machine.
 2. Open the project folder in VS Code.
@@ -59,7 +54,6 @@ How to Run
 7. Refresh the data if required and explore the interactive dashboard.
 
 ## Project Files
-================
 
 - Python Notebook – Data analysis and cleaning.
 - SQL File – PostgreSQL queries.
